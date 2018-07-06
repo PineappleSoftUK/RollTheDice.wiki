@@ -23,4 +23,4 @@ You can now launch .jar files by simply double-clicking the file.
 **Linux**
 
 * Navigate to the directory containing the .jar
-* Execute java -jar filename.jar
+* Execute `java -jar filename.jar`
