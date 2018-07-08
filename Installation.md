@@ -3,7 +3,8 @@
 You must have JRE installed. If you are downloading from GitHub you should have ant or similar installed.
 
 ## Running from GitHub
-
+* Ensure ant is installed
+* In a terminal/command prompt window enter the command: `ant compile jar run`
 
 ## Running a .jar downloaded from pineapplesoft.co.uk
 
